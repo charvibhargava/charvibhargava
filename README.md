@@ -1,6 +1,8 @@
 # Hi, I'm Charvi
 
-I'm a program manager working between product, go-to-market (GTM) and operations. I build automations and dashboards for work that teams still do by hand.
+**Automation builder who puts AI to work.** I help teams save hours by automating the work that slows them down, so they can focus on what matters most.
+
+**[See my portfolio](https://charvibhargava.github.io/)**: the workflows I've built, and three demos you can try.
 
 ## What I work with
 
