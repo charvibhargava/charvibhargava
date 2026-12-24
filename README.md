@@ -28,5 +28,5 @@ Built in JavaScript with AI help, on sample data.
 From learning web development in 2022:
 
 - [Keep-notes](https://github.com/charvibhargava/Keep-notes): colour-coded sticky notes that save in your browser (React)
-- [QR-generator](https://github.com/charvibhargava/QR-generator): turns a link into a QR code (JavaScript)
+- [QR-generator](https://github.com/charvibhargava/QR-generator): turns a link into a QR code (JavaScript, [try it](https://charvibhargava.github.io/QR-generator/))
 - [instagram-clone](https://github.com/charvibhargava/instagram-clone): sign-up, profiles, follows and a photo feed (React, Firebase)
