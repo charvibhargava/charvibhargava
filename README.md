@@ -18,12 +18,10 @@ Built in JavaScript with AI help, on sample data.
 
 ## What I work with
 
-| | |
-|---|---|
-| **Automation** | n8n, Make, Zapier, LLMs |
-| **Data** | SQL, Python, Google Sheets |
-| **Code** | JavaScript |
-| **GTM tools** | Zoho CRM, Customer.io, Lokalise |
+- **Automation:** n8n, Make, Zapier, LLMs
+- **Data:** SQL, Python, Google Sheets
+- **Code:** JavaScript
+- **GTM tools:** Zoho CRM, Customer.io, Lokalise
 
 ## Earlier practice projects
 
